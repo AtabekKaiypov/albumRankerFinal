@@ -1,0 +1,29 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Runtime uploads (user data)
+uploads/
+
+# Local environment / secrets
+.env
+.env.*
+*.local.*
+config.local.php
+config.override.php
+
+# Database dumps (keep schema/migrations tracked)
+database.sql
+*.sqlite
+*.sqlite3
+*.db
+
